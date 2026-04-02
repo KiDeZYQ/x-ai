@@ -1,0 +1,2 @@
+### 聊天
+GET http://localhost:8080/chat/ai?userInput=我刚问了什么

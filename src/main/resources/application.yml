@@ -1,0 +1,12 @@
+
+spring:
+  application:
+    name: x-ai
+  ai:
+    # ollama ??
+    ollama:
+      base-url: http://127.0.0.1:11434
+      chat:
+        model: qwen3:0.6b
+      embedding:
+        model: nomic-embed-text:latest
