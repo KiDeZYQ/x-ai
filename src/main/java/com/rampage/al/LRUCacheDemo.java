@@ -1,4 +1,4 @@
-package thread;
+package com.rampage.al;
 
 import java.util.HashMap;
 import java.util.LinkedHashMap;
